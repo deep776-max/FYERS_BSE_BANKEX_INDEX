@@ -1,2 +1,3 @@
 run_name,ticker,symbol,rounding_multiple,index_available,futures_available,lowest_strike,highest_strike,timeframes
 BSE_BANKEX_INDEX_20261029_135234,BANKEX-INDEX,BANKEX,100,True,True,56500,69600,5S|1|5|60|D
+BSE_BANKEX_INDEX_20261126_125257,BANKEX-INDEX,BANKEX,100,True,True,56800,77000,5S|1|5|60|1D
